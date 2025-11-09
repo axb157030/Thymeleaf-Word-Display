@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Hello Thymeleaf</title>
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-50 flex items-center justify-center min-h-screen">
+<!-- Soft blue background; flexbox centers content -->
+<div class="text-center bg-white p-10 rounded-lg shadow-lg">
+    <!-- Centered white card with padding, rounded corners, and large shadow -->
+    <h1 class="text-4xl font-extrabold text-blue-700">
+        Hello <span th:text="${word}">World</span>!
+    </h1>
+    <!-- Greeting:
+         - very large text
+         - extra bold
+         - blue color -->
+    <a href="/form"
+       class="mt-6 inline-block text-blue-600 hover:underline text-sm">
+        Go back
+    </a>
+    <!-- Link:
+         - margin-top
+         - inline block for spacing
+         - blue text
+         - underline on hover
+         - small font -->
+</div>
+</body>
+</html>
